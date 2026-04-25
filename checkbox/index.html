@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>CheckBox</title>
+    </head>
+    <body>
+        <form action ="" method="get">
+            <div>
+                <label>
+                    <input type="checkbox" id="agree" name="agree">
+                    同意する
+                </label>
+               
+            </div>
+            <div>
+                <button type="submit">送信</button>
+            </div>
+        </form>
+        <script>
+            //ボタンタグを取得して、disabled属性をtrueにする(無効にするという意味)
+            //querySelectorは要素を特定できる場合にのみ使用する。複数の要素がある場合は、最初の要素だけを取得する。
+            const button=document.querySelector('form button');
+            const checkbox = document.querySelector('#agree');
+           
+            button.disabled=true;
+            checkbox.addEventListener('change',()=>{
+                // alert(checkbox.checked);
+                //もしチェックボックスのチェックがついていたらボタンを有効にし、ついていなければ無効にする
+                // if(checkbox.checked==true){
+                //     button.disabled=false;
+                // }else{
+                //     button.disabled=true;
+                // }
+                button.disabled=!checkbox.checked; //チェックがついていないときは、ボタンを無効にする
+                
+            });
+            // document.querySelector('#agree').addEventListener('change',()=>{
+            //     alert(document.querySelector('#agree').checked);
+            // });
+        </script>
+    </body>
+</html>

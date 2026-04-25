@@ -1,0 +1,31 @@
+/* @import url('destyle.css'); */
+
+.menu{
+    display:flex;
+    gap:10px;
+}
+/*
+.menu li{
+    padding-right:10px;
+    border:1px solid #ccc;
+}
+*/
+nav{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    padding:20px;
+    background-color:#ccc;
+}
+
+nav h1{
+    font-size:1.5em;
+    /*weight 太字*/
+    font-weight:bold;
+
+}
+/*:これによってなになにしたときにできる*/
+a:not(.logo):hover{
+    color:#646cff;
+    text-decoration: underline;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>ショッピングカート</h1>
+    <p>strawberry : 150円</p>
+    <div>
+        <label>個数</label>
+        <select id="count">
+            <option value="0">0</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+    </div>
+    <script>
+        const price = 150;
+        document.querySelector('#count').addEventListener('change',()=>{
+            //const count = document.querySelector('#count').value;
+            //const total = Number(count) * 150;
+            //countは文字列なので、Number関数で数値に変換する
+            //counterSelector.value*price
+            let sum = Number(counterSelector.value) * price;
+           //toLocaleString()は、数値をローカライズされた文字列に変換するメソッド,カンマを入れれる
+            alert(sum.toLocaleString());
+        });
+    </script>
+</body>
+</html>

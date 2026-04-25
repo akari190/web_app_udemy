@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>show Prefecture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>都道府県</h1>
+    </div>
+    <!-- <select name ="pref" id="pref"> -->
+        <!-- <option value="hokkaido">北海道</option>
+        <option value="aomori">青森県</option>
+        <option value="iwate">岩手県</option>
+        <option value="miyagi">宮城県</option>
+        <option value="akita">秋田県</option>
+        <option value="yamagata">山形県</option>
+        <option value="fukushima">福島県</option> -->
+
+    </select>    
+    <script>
+        const prefs = [
+            '北海道',
+            '青森県',
+            '岩手県',
+            '宮城県',
+            '秋田県',
+            '山形県',
+            '福島県'
+        ];
+
+        // for(let i=0;i<prefs.length;i++){
+        //     document.write(prefs[i]+'<br>');
+        // }
+        //document.write(prefs[1]);
+
+        // //配列にのみ使用可能なfor of文
+        // for(pref of prefs){
+        //     document.write(pref+'<br>');
+        // }
+
+        // prefs.push('秋田県','山形県');
+        // prefs.unshift('あいうえお'); //一番上に入れる
+        // prefs.pop();//一番下の要素を消す
+        // prefs.shift();//先頭から値を削除する
+
+        //数値の入れ替えについて
+        //Array.splice(挿入する添え字,削除する個数,置き換える値,置き換えるあたい)
+        // prefs[0]='北海道';
+        // prefs.splice(1,2,'あおもり','いわて');
+        
+        let html='<select name="pref" id="pref">';
+        prefs.forEach((pref,index)=>{
+            html += `<option value="${pref}">${pref}</option>`;
+        });
+        html += '</select>';
+        document.querySelector('.container').innerHTML = html;
+    </script>
+
+</body>
+
+
+</html>

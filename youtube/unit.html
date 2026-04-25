@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>CSSの単位</title>
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <style>
+
+            html{
+                font-size:16px;
+
+            }
+            article{
+                font-size:3em;
+                /*左から右にテキストを配置する*/
+                direction:ltr;
+                /*horizontal-tbは上から下にテキストを配置する*/
+                writing-mode:vertical-rl;
+            }
+            .box{
+                background-color:#333;
+                width:1in;
+                height:50%;
+                padding:10px;
+            }
+            .container{
+                width:200px;
+                border:#333 solid 1px;
+            }
+            h1{
+                /*em:本文の文字の大きさに合わせて、何倍かで指定できる*/
+                font-size:1.5em;
+                border-inline-start:5px solid #333;
+                padding-inline-start:10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+                  <div class="box">box</div>
+        </div>  
+        <article>
+            <h1>見出し</h1>
+            <p>本文です</p>
+        </article>
+    </body>
+</html>

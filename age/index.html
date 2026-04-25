@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Age Calculator</title>
+    </head>
+    <body>
+        <form action ="" method="get">
+            <label>
+                年齢: <input type="number" name="age" id="age" required>
+            </label>
+            <button type="submit">送信</button>
+
+            <script>
+                const age=document.querySelector('#age');
+                 age.addEventListener('input',()=>{
+                    //age.valueの値が0未満の場合、エラーメッセージを表示する
+                    if(Number(age.value)<0 || Number(age.value) >=130){
+                        alert('年齢は0以上129以下で入力してください');
+                        e.preventDefault();
+
+                    }
+                });
+            </script>
+        </form>
+    </body>
+</html>

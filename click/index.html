@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>Document</title>
+        
+    </head>
+    <body>
+        <button id="open_button">表示する</button>
+        <div id="long_content">
+            <p>長いコンテンツ</p>
+            <p>長いコンテンツ</p>
+            <p>長いコンテンツ</p>
+            <p>長いコンテンツ</p>
+            <p>長いコンテンツ</p>
+            <p>長いコンテンツ</p>
+            <p>長いコンテンツ</p>
+            <p>長いコンテンツ</p>
+        </div>
+        <script>
+            // const caution =()=>{
+            //     alert('クリックされました')
+            // }
+        //     const btn=document.getElementById('open_button');
+        //    // btn.addEventListner('click',caution); /*クリックされたらcaution関数を呼び出す*/
+        //    //無名関数(一回しか使わないんだから直接つなぐ)
+        //    btn.addEventListner('click',()=>{
+        //         alert('クリックされました')
+        //     });
+
+        const longContent = document.getElementById('long_content');
+        /*display:noneで非表示にする*/
+        longContent.style.display='none';
+        document.getElementById('open_button').addEventListener('click',()=>{
+        longContent.style.display='block'; //標準値がblock
+        });
+            /*function caution(){
+                alert('クリックされました')
+            }
+            const caution = function(){
+                alert('クリックされました')
+            }
+            */
+        </script>
+    </body>
+</html>

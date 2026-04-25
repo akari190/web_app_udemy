@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>ボタン</title>
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+        
+        <style>
+            body{
+                padding:20px;
+            }
+            .box{
+                width:4000px;
+                height:200px;
+                border:1px solid #333;
+                /*ストライプ模様*/
+                background:repeating-linear-gradient(
+                    45deg,/*角度の指定*/
+                    #6a11cb,
+                    #2575fc 20%
+                );
+            
+                
+                /*中心から円形に*/
+                background:radial-gradient(
+                    circle,
+                    #6a11cb,
+                    #2575fc
+                );
+                /*線を円形に伸ばす*/
+                background : conic-gradient(
+                    from 90deg,
+                    #6a11cb,
+                    #2575fc,
+                    #6a11cb
+                );
+            }
+          
+        </style>
+    </head>
+    <body>
+        <div class="box"></div>
+    </body>
+</html>
